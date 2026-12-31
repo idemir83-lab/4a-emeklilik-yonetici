@@ -1,6 +1,6 @@
 {
-  "version": "2.1.150",
-  "build": "2.1.150-b281026ac3e6592c",
+  "version": "2.1.157",
+  "build": "2.1.157-496d3edcfb17ea6a",
   "variant": "yonetici-sifresiz",
-  "source_sha256": "8697b07e8547c37739ca14483d0bff188bd35efffc09c9cc18325cc569d0417c"
+  "source_sha256": "6e98e50bda72c4fc018d23095989e4271f11093766941c0c43b4d81cecbf42ef"
 }
