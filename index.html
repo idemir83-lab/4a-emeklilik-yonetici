@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="tr">
-<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="emeklilik-build" content="2.1.143-cd687040b547901a"><script id="mphb-calendar">(function(){
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="emeklilik-build" content="2.1.149-397f39688cd8fcc3"><script id="mphb-calendar">(function(){
 const key='4a-yonetici:emeklilik.mphb.calendar.v1', pad=n=>String(n).padStart(2,'0'), iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()), period=d=>iso(d).slice(0,7).replace('-','/');
 function parse(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;let a=s.split('-').map(Number),d=new Date(a[0],a[1]-1,a[2]);return iso(d)===s?d:null;}
 function config(){try{return JSON.parse(localStorage.getItem(key))||{}}catch(e){return {}}}
@@ -2533,6 +2533,8 @@ body[data-mod="gece"] #ab-tbl tr.ab-grup select:disabled { color: #e6eefb !impor
 .mk .bant.bk-sic { text-overflow: clip; letter-spacing: 0; font-size: .95em; padding-left: 3px; padding-right: 3px; }   /* Bağ-Kur sicili kesilmeden */
 
 .mk .bk-tab td.c { font-size: .92em; padding-left: 2px; padding-right: 2px; text-overflow: clip; }
+.mk .bk-tab td:first-child { padding-left: 1px; padding-right: 1px; text-overflow: clip; }
+.mk .bk-tab .es-sic, .mk .bk-tab .es-top { white-space: normal; text-overflow: clip; overflow-wrap: anywhere; letter-spacing: 0; padding-left: 2px; padding-right: 2px; font-size: .92em; }
 
 /* Bilgi Formu 1. sayfa: sol sütun yazdırmada / PDF'te imza kutusuna taşmasın (satırlar biraz daha sık) */
 .bf:not(.s2) td { height: 3.55mm; }
@@ -4769,7 +4771,7 @@ body[data-mod="gece"] #x-statu-not .statu-dagilim b {color:#add9ff;}
     <div class="ym-imza">
       <div class="ym-imza-kart"><span class="ym-imza-ik" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span>
         <span class="ym-imza-yazi"><small>Tasarım ve Geliştirme</small><b>İbrahim DEMİR</b></span>
-        <span class="im-surum">Sürüm <b data-release-version>v2.1.143-Y (Şifresiz)</b></span><span class="im-release-date">Son güncelleme <b data-release-date>31.12.2026</b></span><details class="im-release-history"><summary>Sürüm geçmişi</summary><div><b>v2.1.143 · 31.12.2026</b><p>Tamamen iptal edilen hizmetin ilk işe giriş tarihi aday olmaktan çıkar; aynı dönemdeki geçerli hizmet ve kısmi iptaller korunur.</p></div><div><b>v2.1.142 · 31.12.2026</b><p>Hizmet Dökümü yıllık toplamında 4/a İptal belgelerinin gün ve kazancı düşülür; manuel ekleme ve düzenleme sonrası toplam doğru gösterilir. Bilgi Formu ve hesap motorları değişmedi.</p></div><div><b>v2.1.141 · 31.12.2026</b><p>Statü motorunda aynı bordro dönemindeki ters giriş/çıkış tarihleri net hizmeti düşürmez; son 2.520 gün dışında kalan tarih uyuşmazlıkları bilgi notu, kararı etkileyebilecek durumlar teyit uyarısı olarak gösterilir.</p></div><div><b>v2.1.140 · 31.12.2026</b><p>Müf/Denet belge mahiyetleri metin ve pano aktarımında tanındı; eski hizmet ve işe giriş tarihinin atlanması düzeltildi.</p></div><div><b>v2.1.139 · 31.12.2026</b><p>Tarihleri kesin biçimde tamamen örtüşen 4/a hizmetlerinde eksik çakışma düşümü düzeltildi.</p></div><div><b>v2.1.138 · 31.12.2026</b><p>Çakışmayan karma statü geçişleri, eşleşen asıl/iptal kayıtları ve 31 günlük statü hesabı düzeltildi.</p></div><div><b>v2.1.137 · 30.12.2026</b><p>PWA güncelleme bildirimi yalnız gerçek sürüm değişikliğinde gösterilir; eski bildirimler kaldırılır, açık hesaplamalar korunur.</p></div><div><b>v2.1.136 · 30.12.2026</b><p>2829 Kontrolü statü ayrıntılarında ilgili mevzuat dayanağı dinamik gösterilir; hesaplama kuralları korunur.</p></div><div><b>v2.1.135 · 30.12.2026</b><p>2829 Kontrolü mobil görünümünde tüm sütunlar ekrana sığar. Statü sonucu kısaltıldı; ayrıntılar açılır bölümde, PDF ve yazdır çıktılarında eksiksiz korunur. Hesaplama motoru değişmedi.</p></div><div><b>v2.1.134 · 30.12.2026</b><p>Hizmet Dökümü sütun adları ve başlık renkleri: İptal / Geri Al (açık mavi) ve Çakışan gün (açık turuncu). Düğmeler ve hesaplama kuralları değişmedi.</p></div><div><b>v2.1.133 · 30.12.2026</b><p>Hizmet iptalinde onay penceresi kaldırıldı. Aynı satırdaki Geri al düğmesi hizmeti tekrar hesaba katar; son satır ve 4/b toplamı için geri alma koruması eklendi.</p></div><div><b>v2.1.132 · 30.12.2026</b><p>2013/11 (2015/19) uyarınca 31 günlük ayda doğrulanan ardışık 4/a–4/b statü geçişleri son 2.520 gün tespitinde 31 gün alınır. Ana prim ve aylık hesabı korunur; gerçek çakışma/uyuşmazlık uyarıları devam eder.</p></div><div><b>v2.1.131 · 30.12.2026</b><p>Karma 4/a–4/b aylık hizmette statüye etkisi en çok 30 gün olan belirsizlik, sonuç değişmiyorsa bilgi notuna dönüştürüldü. Eşitlik ve belirsiz sonucu koruyan kontrol devam eder.</p></div><div><b>v2.1.130 · 30.12.2026</b><p>Borçlanma günlerinin 30/360 uyumu; statü sonucunu değiştirmeyen sınırlı dönem belirsizlikleri bilgi notu olarak gösterilir.</p></div><div><b>v2.1.129 · 30.12.2026</b><p>Ana sayfa statü satırı sadeleştirildi; mevzuat, statülere göre gün dağılımı ve karar gerekçesi bilgi simgesine taşındı.</p></div><div><b>v2.1.128 · 30.12.2026</b><p>2829 m.8, 5510 Geçici m.2 ve m.53 ile 2018/38 statü kontrolü; eşitlikte son statü, tüm hizmet/2.520 gün ayrımı ve belirsiz dönem uyarısı.</p></div><div><b>v2.1.127 · 30.12.2026</b><p>Edge aktarımı: Ek-5 tarım, 4/b tarım ve Ek-76/Ek-83 ihya gibi özel statülerde boş veya tireli belge alanları desteklenir.</p></div><div><b>v2.1.126 · 30.12.2026</b><p>Edge kurum ekranı çok satırlı pano verisi: 4/a, 4/b ve boş belge kodlu borçlanma satırları konumları korunarak okunur.</p></div><div><b>v2.1.125 · 30.12.2026</b><p>2004/05 öncesi PTC: kesişmeyen işyerlerinin tahmini ay dağılımında yapay çakışma düzeltildi.</p></div><div><b>v2.1.124 · 30.12.2026</b><p>Edge ve Chrome pano aktarımında HTML tablo desteği, metin normalizasyonu ve eksik döküm uyarısı.</p></div><div><b>v2.1.123 · 29.12.2026</b><p>7566 sayılı Kanuna göre borçlanma oranları ve PEK üst sınırı; eski kayıt uyumu ve ortak senaryo hesabı.</p></div><div><b>v2.1.122 · 29.12.2026</b><p>Çalışma Gücü Düzeyi seçeneklerine yüzde aralıkları eklendi; hesaplama değerleri korundu.</p></div><div><b>v2.1.121 · 29.12.2026</b><p>Hizmet Dökümü Veri Aktarımı bölümündeki giriş alanı ve düğmeler 4 piksel kısaltıldı.</p></div><div><b>v2.1.120 · 29.12.2026</b><p>Toptan ödeme hesabında 2026 prim oranları ve emeklilik hakkı kontrolü güncellendi. Mükerrer kayıtlar ayıklandı. Yaşlılık ve ölüm toptan ödemelerinde borçlanmalar ayrı değerlendiriliyor.</p></div><div><b>v2.1.119 · 29.12.2026</b><p>Boş gelişme hızı (GH) sıfır sayılmaz. TÜFE, GH, dönem zammı veya en düşük aylık eksikse tutar hesaplanmaz. Prim günü ve emeklilik şartları görünür kalır.</p></div><div><b>v2.1.118 · 28.12.2026</b><p>Hizmet Dökümü Veri Aktarımı bölümü işlem tamamlandığında açık kalır. Önceki başarı bildirimi ve formu temizleme düğmesi geri getirildi. Diğer ana sayfa düzenlemeleri korundu.</p></div><div><b>v2.1.117 · 28.12.2026</b><p>Başarıyla işlenen hizmet dökümü tek satırda özetlenir. Çakışma yoksa gün sayısı normal renkte görünür. Hesaplanan işe giriş tarihi farklıysa bilgi simgesi turuncu olur. Ana sayfadaki çerçeveler ve gölgeler hafifletildi, mobil tablo başlıkları kısaltıldı ve üst çubuktaki düğme grupları ayrıldı. Gün sayılarının yazımı korundu.</p></div><div><b>v2.1.116 · 28.12.2026</b><p>Masaüstünde sayfa değiştirirken sol menü ve üst çubuk Anasayfa ile aynı boyutta kalır. Kaydırma çubuğunun görünüp kaybolması üst simgeleri kaydırmaz.</p></div><div><b>v2.1.115 · 28.12.2026</b><p>Tahsis Talebi ekranındaki alt başlık kaldırıldı. Telefon alanı Banka / PTT tercihinin sağına taşındı.</p></div><div><b>v2.1.114 · 28.12.2026</b><p>Bilgi formu ek alanları, PDF önizle ve Yazdır düğmeleri aynı satıra hizalandı. Ek alanlar düğmelerin altında açılır.</p></div><div><b>v2.1.113 · 28.12.2026</b><p>Hizmet Dökümü ekranında dönem satırları 40 pikselden 30 piksele indirildi. Satırlar ince çizgilerle ayrıldı ve yıllık toplamlar açık yeşille vurgulandı.</p></div><div><b>v2.1.112 · 28.12.2026</b><p>Bilgisayarda ana sayfa, tarayıcı %100 iken önceki %90 görünümüne göre sabit oranda küçültüldü. Bölümler açılıp kapandığında ölçek değişmez.</p></div><div><b>v2.1.111 · 28.12.2026</b><p>Emeklilik Şartları sütunu Aylık ve Yaş Şartı ile, Sonuç kutusu Toplam ve Ödenecek Tutar ile hizalandı. Bu hizalama telefon ve bilgisayar ekranlarına göre uyarlanır.</p></div><div><b>v2.1.110 · 28.12.2026</b><p>Ana sayfadaki Tescil Bilgileri bölümünde İşten Çıkış Tarihi ile Hesaplanan İşe Giriş Tarihi yer değiştirdi.</p></div><div><b>v2.1.109 · 27.12.2026</b><p>Ana sayfada çakışan gün sayısı, tarih uyarıları ve üst şeritteki kırmızı uyarı normal yazı kalınlığıyla gösterilir.</p></div><div><b>v2.1.108 · 27.12.2026</b><p>Kullanıcı portalına ana sayfada Aylık Bilgileri, BYK seçimi ve Hesaplamalar menüsünde Emekli Maaşı dökümü eklendi. Hesaplanan İşe Giriş Tarihi satırındaki bilgi simgesi, başlangıcı etkileyen borçlanma türlerini ve gün sayılarını gösterir.</p></div><div><b>v2.1.107 · 27.12.2026</b><p>Hizmet dökümü aktarımında “Veriler İşleniyor” göstergesinin toplam süresi 2 saniyeye ayarlandı. İşlem daha uzun sürerse gösterge işlem tamamlanana kadar açık kalır.</p></div><div><b>v2.1.106 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümünde Kalan Yaşı sütunu, tahsis talep tarihinden yaş şartının dolacağı tarihe kadar kalan süreyi yıl, ay ve gün olarak gösterir. Örneğin bir gün kaldığında «1 gün» yazar.</p></div><div><b>v2.1.105 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümü yaş şartı sağlanana kadar kapalı başlar. Yaş şartı sağlandığında otomatik açılır. Başlığa dokunarak bölümü açıp kapatabilirsiniz.</p></div><div><b>v2.1.104 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümünde Kalan Yaşı sütunu, yaş şartı sağlanana kadar yaş farkını yıl olarak gösterir. Şart sağlandığında yeşil tik görünür.</p></div><div><b>v2.1.103 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümü Aylık Bilgileri ile hizalandı. Kalan Yaşı sütununda yaş şartının sağlanıp sağlanmadığı gösterilir.</p></div><div><b>v2.1.102 · 27.12.2026</b><p>Malullük aylığında son sigortalılık statüsü esas alınır. Ana sayfa ve 2829 Kontrolü aynı seçimi kullanır. Belirsiz statü için elle seçim yapılabilir.</p></div><div><b>v2.1.101 · 27.12.2026</b><p>Mükteza Tablosu, Çalışma Gücü Düzeyi ve Kont. Muay. Tarihi bilgilerini ana sayfadaki seçime göre gösterir.</p></div><div><b>v2.1.100 · 27.12.2026</b><p>2829 Kontrolü tablosu artık 4/b günlerini ilgili yılda gösteriyor. Yıllık satırlar ve toplam aynı hizmet günlerini kullanıyor.</p></div><div><b>v2.1.99 · 27.12.2026</b><p>Emeklilik Bilgi Notu yalnız üst menüden açılır.</p></div><div><b>v2.1.98 · 26.12.2026</b><p>Üst menü: Emeklilik Bilgi Notu ve tablo kısayolu.</p></div><div><b>v2.1.97 · 26.12.2026</b><p>Minimal kurumsal başlık geçişi.</p></div><div><b>v2.1.47 · 25.12.2026</b><p>Emeklilik hakkı varsa yalnız sağlanan şartlar gösterilir.</p><b>v2.1.46 · 25.12.2026</b><p>Son ay hizmeti ekle alanındaki ek dönem bağlantısı gizlendi.</p></div><div><b>v2.1.45 · 24.12.2026</b><p>Ana sayfa başlık renkleri eşitlendi ve ince dalga çizgileri eklendi.</p></div><div><b>v2.1.44 · 24.12.2026</b><p>Emeklilik şartları ve talep tarihi tablolarının sütunları hizalandı.</p><b>v2.1.42 · 24.12.2026</b><p>Renk teması seçildiğinde menü otomatik kapanır.</p><b>v2.1.41 · 24.12.2026</b><p>Ana sayfa başlıkları veri aktarımı başlığına göre standartlaştırıldı.</p></div><div><b>v2.1.40 · 24.12.2026</b><p>Borçlanma giriş hücreleri bütünleşik tablo tasarımına uyarlandı.</p></div><div><b>v2.1.39 · 24.12.2026</b><p>Dijital Premium – ışıklı simge başlık tasarımı.</p></div><div><b>v2.1.38 · 24.12.2026</b><p>Hibrit Kurumsal Premium başlık tasarımı.</p></div><div><b>v2.1.37 · 24.12.2026</b><p>Talep tarihindeki durum tablosunun hücre gölgeleri Emeklilik Şartları ile eşitlendi.</p></div><div><b>v2.1.36 · 24.12.2026</b><p>Birleşik satır başlıkları seçili temaya uygun açık renkli yüzeye kavuştu.</p></div><div><b>v2.1.35 · 24.12.2026</b><p>Talep tarihindeki durum tablosunda yatay hücre boşlukları kaldırıldı.</p></div><div><b>v2.1.28 · 24.12.2026</b><p>Askerlik borçlanması ana sayfaya taslak olarak aktarılır; yalnız Hizmet dökümüne ekle ile hesaplara katılır.</p></div><div><b>v2.1.24 · 24.12.2026</b><p>Otomatik dönem örneği ekleme hatası düzeltildi.</p></div><div><b>v2.1.21 · 24.12.2026</b><p>Dinamik dönem örnekleri eklendi.</p></div><div><b>v2.1.19 · 24.12.2026</b><p>Yönetici veri alanındaki Yapıştır düğmesi kaldırıldı.</p></div><div><b>v2.1.18 · 24.12.2026</b><p>2027 brüt asgari ücret eklendi.</p></div><div><b>v2.1.17 · 24.12.2026</b><p>Yapıştır düğmesi şeffaf zemin ve koyu simge/yazı.</p></div><div><b>v2.1.16 · 23.12.2026</b><p>Yapıştır düğmesi görünürlüğü düzeltildi.</p></div><div><b>v2.1.15 · 23.12.2026</b><p>Metin yapıştırma alanı sadeleştirildi.</p></div><div><b>v2.1.14 · 23.12.2026</b><p>Veri aktarım düğmeleri sadeleştirildi.</p></div><div><b>v2.1.12 · 23.12.2026</b><p>Analiz merkezi ve kısayol düğmesi kaldırıldı.</p></div><div><b>v2.1.11 · 22.12.2026</b><p>Ek-25 varsayılan seçimleri ve kompakt giriş alanı.</p></div><div><b>v2.1.10 · 22.12.2026</b><p>Ek-25 bağımsız iletişim ve borçlanma tercihleri eklendi.</p></div><div><b>v2.1.9 · 14.12.2026</b><p>Döküm borçlanma PEK aktarımı ve yıllık kazanç tablosu uyumu düzeltildi.</p></div><div><b>v2.1.8 · 14.12.2026</b><p>Hesap denetimi genişletildi; doğrulanmamış aylık formülleri korunmuştur.</p></div><div><b>v2.1.7 · 14.12.2026</b><p>BYK ve 4/b asgari mukayese günleri güncellendi.</p></div><div><b>v2.1.5-Y · 06.12.2026</b><p>Hizmet dökümü tablo başlıkları ve üst boşluk daraltıldı.</p><b>v2.1.4-Y · 06.12.2026</b><p>2829 kontrolüne PDF önizleme ve yazdırma eklendi; diğer statüler başlangıçta kapalı.</p><b>v2.1.3-Y · 06.12.2026</b><p>Menü sayfalarının alt başlıkları ana sayfanın dinamik renk standardına bağlandı.</p><b>v2.1.2-Y · 06.12.2026</b><p>Menü sayfalarının ana başlıkları dinamik temaya bağlandı.</p><b>v2.1.1-Y · 06.12.2026</b><p>Logo ve Sade / Ayrıntılı seçimi dinamik renk temalarına bağlandı.</p><b>v2.1.0-Y · 06.12.2026</b><p>Yönetici sürümü: sürüm kartı ve güncelleme bilgileri eklendi.</p><p>Önceki düzenleme: dönem, gün ve kazanç örnek girişleri.</p></div></details></div>
+        <span class="im-surum">Sürüm <b data-release-version>v2.1.149-Y (Şifresiz)</b></span><span class="im-release-date">Son güncelleme <b data-release-date>31.12.2026</b></span><details class="im-release-history"><summary>Sürüm geçmişi</summary><div><b>v2.1.149 · 31.12.2026</b><p>2829 statü kontrolünde bağımsız gün alt sınırı ile 4/a üstünlüğü kanıtlandığında dağılım belirsizliği sonucu engellemez. Diğer hesap motorları ve gerçek teyit uyarıları korunur.</p></div><div><b>v2.1.148 · 31.12.2026</b><p>4/c karma hizmet dosyalarında aylık hesabına Emekli Sandığı gün ve kazançları ile FHZ aktarılır; ortalama kazanç hesabında FHZ ayrı tutulur. Diğer hesap motorları korunur.</p></div><div><b>v2.1.147 · 31.12.2026</b><p>Mükteza hizmet detayında Fahri Asistanlık satırının altında Emekli Sandığı fiilî hizmet zammı günleri gösterilir.</p></div><div><b>v2.1.146 · 31.12.2026</b><p>Mükteza tarih sütunları eşitlendi; Emekli Sandığı gün sütunu sağa, toplamı 2925 sicil başlığının üstüne taşındı.</p></div><div><b>v2.1.145 · 31.12.2026</b><p>Mükteza Emekli Sandığı sicili, net hizmet günleri ve bildirilen hizmet tarihleri otomatik doldurulur; borçlanma ve FHZ ayrı gösterilir.</p></div><div><b>v2.1.144 · 31.12.2026</b><p>Yıllık FHZ/FHSZ kayıtları aktarılır; fiilî prim gününe ve doğrulanabilen dönemlere eklenir, normal statü dağılımından ayrı tutulur.</p></div><div><b>v2.1.143 · 31.12.2026</b><p>Tamamen iptal edilen hizmetin ilk işe giriş tarihi aday olmaktan çıkar; aynı dönemdeki geçerli hizmet ve kısmi iptaller korunur.</p></div><div><b>v2.1.142 · 31.12.2026</b><p>Hizmet Dökümü yıllık toplamında 4/a İptal belgelerinin gün ve kazancı düşülür; manuel ekleme ve düzenleme sonrası toplam doğru gösterilir. Bilgi Formu ve hesap motorları değişmedi.</p></div><div><b>v2.1.141 · 31.12.2026</b><p>Statü motorunda aynı bordro dönemindeki ters giriş/çıkış tarihleri net hizmeti düşürmez; son 2.520 gün dışında kalan tarih uyuşmazlıkları bilgi notu, kararı etkileyebilecek durumlar teyit uyarısı olarak gösterilir.</p></div><div><b>v2.1.140 · 31.12.2026</b><p>Müf/Denet belge mahiyetleri metin ve pano aktarımında tanındı; eski hizmet ve işe giriş tarihinin atlanması düzeltildi.</p></div><div><b>v2.1.139 · 31.12.2026</b><p>Tarihleri kesin biçimde tamamen örtüşen 4/a hizmetlerinde eksik çakışma düşümü düzeltildi.</p></div><div><b>v2.1.138 · 31.12.2026</b><p>Çakışmayan karma statü geçişleri, eşleşen asıl/iptal kayıtları ve 31 günlük statü hesabı düzeltildi.</p></div><div><b>v2.1.137 · 30.12.2026</b><p>PWA güncelleme bildirimi yalnız gerçek sürüm değişikliğinde gösterilir; eski bildirimler kaldırılır, açık hesaplamalar korunur.</p></div><div><b>v2.1.136 · 30.12.2026</b><p>2829 Kontrolü statü ayrıntılarında ilgili mevzuat dayanağı dinamik gösterilir; hesaplama kuralları korunur.</p></div><div><b>v2.1.135 · 30.12.2026</b><p>2829 Kontrolü mobil görünümünde tüm sütunlar ekrana sığar. Statü sonucu kısaltıldı; ayrıntılar açılır bölümde, PDF ve yazdır çıktılarında eksiksiz korunur. Hesaplama motoru değişmedi.</p></div><div><b>v2.1.134 · 30.12.2026</b><p>Hizmet Dökümü sütun adları ve başlık renkleri: İptal / Geri Al (açık mavi) ve Çakışan gün (açık turuncu). Düğmeler ve hesaplama kuralları değişmedi.</p></div><div><b>v2.1.133 · 30.12.2026</b><p>Hizmet iptalinde onay penceresi kaldırıldı. Aynı satırdaki Geri al düğmesi hizmeti tekrar hesaba katar; son satır ve 4/b toplamı için geri alma koruması eklendi.</p></div><div><b>v2.1.132 · 30.12.2026</b><p>2013/11 (2015/19) uyarınca 31 günlük ayda doğrulanan ardışık 4/a–4/b statü geçişleri son 2.520 gün tespitinde 31 gün alınır. Ana prim ve aylık hesabı korunur; gerçek çakışma/uyuşmazlık uyarıları devam eder.</p></div><div><b>v2.1.131 · 30.12.2026</b><p>Karma 4/a–4/b aylık hizmette statüye etkisi en çok 30 gün olan belirsizlik, sonuç değişmiyorsa bilgi notuna dönüştürüldü. Eşitlik ve belirsiz sonucu koruyan kontrol devam eder.</p></div><div><b>v2.1.130 · 30.12.2026</b><p>Borçlanma günlerinin 30/360 uyumu; statü sonucunu değiştirmeyen sınırlı dönem belirsizlikleri bilgi notu olarak gösterilir.</p></div><div><b>v2.1.129 · 30.12.2026</b><p>Ana sayfa statü satırı sadeleştirildi; mevzuat, statülere göre gün dağılımı ve karar gerekçesi bilgi simgesine taşındı.</p></div><div><b>v2.1.128 · 30.12.2026</b><p>2829 m.8, 5510 Geçici m.2 ve m.53 ile 2018/38 statü kontrolü; eşitlikte son statü, tüm hizmet/2.520 gün ayrımı ve belirsiz dönem uyarısı.</p></div><div><b>v2.1.127 · 30.12.2026</b><p>Edge aktarımı: Ek-5 tarım, 4/b tarım ve Ek-76/Ek-83 ihya gibi özel statülerde boş veya tireli belge alanları desteklenir.</p></div><div><b>v2.1.126 · 30.12.2026</b><p>Edge kurum ekranı çok satırlı pano verisi: 4/a, 4/b ve boş belge kodlu borçlanma satırları konumları korunarak okunur.</p></div><div><b>v2.1.125 · 30.12.2026</b><p>2004/05 öncesi PTC: kesişmeyen işyerlerinin tahmini ay dağılımında yapay çakışma düzeltildi.</p></div><div><b>v2.1.124 · 30.12.2026</b><p>Edge ve Chrome pano aktarımında HTML tablo desteği, metin normalizasyonu ve eksik döküm uyarısı.</p></div><div><b>v2.1.123 · 29.12.2026</b><p>7566 sayılı Kanuna göre borçlanma oranları ve PEK üst sınırı; eski kayıt uyumu ve ortak senaryo hesabı.</p></div><div><b>v2.1.122 · 29.12.2026</b><p>Çalışma Gücü Düzeyi seçeneklerine yüzde aralıkları eklendi; hesaplama değerleri korundu.</p></div><div><b>v2.1.121 · 29.12.2026</b><p>Hizmet Dökümü Veri Aktarımı bölümündeki giriş alanı ve düğmeler 4 piksel kısaltıldı.</p></div><div><b>v2.1.120 · 29.12.2026</b><p>Toptan ödeme hesabında 2026 prim oranları ve emeklilik hakkı kontrolü güncellendi. Mükerrer kayıtlar ayıklandı. Yaşlılık ve ölüm toptan ödemelerinde borçlanmalar ayrı değerlendiriliyor.</p></div><div><b>v2.1.119 · 29.12.2026</b><p>Boş gelişme hızı (GH) sıfır sayılmaz. TÜFE, GH, dönem zammı veya en düşük aylık eksikse tutar hesaplanmaz. Prim günü ve emeklilik şartları görünür kalır.</p></div><div><b>v2.1.118 · 28.12.2026</b><p>Hizmet Dökümü Veri Aktarımı bölümü işlem tamamlandığında açık kalır. Önceki başarı bildirimi ve formu temizleme düğmesi geri getirildi. Diğer ana sayfa düzenlemeleri korundu.</p></div><div><b>v2.1.117 · 28.12.2026</b><p>Başarıyla işlenen hizmet dökümü tek satırda özetlenir. Çakışma yoksa gün sayısı normal renkte görünür. Hesaplanan işe giriş tarihi farklıysa bilgi simgesi turuncu olur. Ana sayfadaki çerçeveler ve gölgeler hafifletildi, mobil tablo başlıkları kısaltıldı ve üst çubuktaki düğme grupları ayrıldı. Gün sayılarının yazımı korundu.</p></div><div><b>v2.1.116 · 28.12.2026</b><p>Masaüstünde sayfa değiştirirken sol menü ve üst çubuk Anasayfa ile aynı boyutta kalır. Kaydırma çubuğunun görünüp kaybolması üst simgeleri kaydırmaz.</p></div><div><b>v2.1.115 · 28.12.2026</b><p>Tahsis Talebi ekranındaki alt başlık kaldırıldı. Telefon alanı Banka / PTT tercihinin sağına taşındı.</p></div><div><b>v2.1.114 · 28.12.2026</b><p>Bilgi formu ek alanları, PDF önizle ve Yazdır düğmeleri aynı satıra hizalandı. Ek alanlar düğmelerin altında açılır.</p></div><div><b>v2.1.113 · 28.12.2026</b><p>Hizmet Dökümü ekranında dönem satırları 40 pikselden 30 piksele indirildi. Satırlar ince çizgilerle ayrıldı ve yıllık toplamlar açık yeşille vurgulandı.</p></div><div><b>v2.1.112 · 28.12.2026</b><p>Bilgisayarda ana sayfa, tarayıcı %100 iken önceki %90 görünümüne göre sabit oranda küçültüldü. Bölümler açılıp kapandığında ölçek değişmez.</p></div><div><b>v2.1.111 · 28.12.2026</b><p>Emeklilik Şartları sütunu Aylık ve Yaş Şartı ile, Sonuç kutusu Toplam ve Ödenecek Tutar ile hizalandı. Bu hizalama telefon ve bilgisayar ekranlarına göre uyarlanır.</p></div><div><b>v2.1.110 · 28.12.2026</b><p>Ana sayfadaki Tescil Bilgileri bölümünde İşten Çıkış Tarihi ile Hesaplanan İşe Giriş Tarihi yer değiştirdi.</p></div><div><b>v2.1.109 · 27.12.2026</b><p>Ana sayfada çakışan gün sayısı, tarih uyarıları ve üst şeritteki kırmızı uyarı normal yazı kalınlığıyla gösterilir.</p></div><div><b>v2.1.108 · 27.12.2026</b><p>Kullanıcı portalına ana sayfada Aylık Bilgileri, BYK seçimi ve Hesaplamalar menüsünde Emekli Maaşı dökümü eklendi. Hesaplanan İşe Giriş Tarihi satırındaki bilgi simgesi, başlangıcı etkileyen borçlanma türlerini ve gün sayılarını gösterir.</p></div><div><b>v2.1.107 · 27.12.2026</b><p>Hizmet dökümü aktarımında “Veriler İşleniyor” göstergesinin toplam süresi 2 saniyeye ayarlandı. İşlem daha uzun sürerse gösterge işlem tamamlanana kadar açık kalır.</p></div><div><b>v2.1.106 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümünde Kalan Yaşı sütunu, tahsis talep tarihinden yaş şartının dolacağı tarihe kadar kalan süreyi yıl, ay ve gün olarak gösterir. Örneğin bir gün kaldığında «1 gün» yazar.</p></div><div><b>v2.1.105 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümü yaş şartı sağlanana kadar kapalı başlar. Yaş şartı sağlandığında otomatik açılır. Başlığa dokunarak bölümü açıp kapatabilirsiniz.</p></div><div><b>v2.1.104 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümünde Kalan Yaşı sütunu, yaş şartı sağlanana kadar yaş farkını yıl olarak gösterir. Şart sağlandığında yeşil tik görünür.</p></div><div><b>v2.1.103 · 27.12.2026</b><p>Yaşlılık Toptan Ödeme bölümü Aylık Bilgileri ile hizalandı. Kalan Yaşı sütununda yaş şartının sağlanıp sağlanmadığı gösterilir.</p></div><div><b>v2.1.102 · 27.12.2026</b><p>Malullük aylığında son sigortalılık statüsü esas alınır. Ana sayfa ve 2829 Kontrolü aynı seçimi kullanır. Belirsiz statü için elle seçim yapılabilir.</p></div><div><b>v2.1.101 · 27.12.2026</b><p>Mükteza Tablosu, Çalışma Gücü Düzeyi ve Kont. Muay. Tarihi bilgilerini ana sayfadaki seçime göre gösterir.</p></div><div><b>v2.1.100 · 27.12.2026</b><p>2829 Kontrolü tablosu artık 4/b günlerini ilgili yılda gösteriyor. Yıllık satırlar ve toplam aynı hizmet günlerini kullanıyor.</p></div><div><b>v2.1.99 · 27.12.2026</b><p>Emeklilik Bilgi Notu yalnız üst menüden açılır.</p></div><div><b>v2.1.98 · 26.12.2026</b><p>Üst menü: Emeklilik Bilgi Notu ve tablo kısayolu.</p></div><div><b>v2.1.97 · 26.12.2026</b><p>Minimal kurumsal başlık geçişi.</p></div><div><b>v2.1.47 · 25.12.2026</b><p>Emeklilik hakkı varsa yalnız sağlanan şartlar gösterilir.</p><b>v2.1.46 · 25.12.2026</b><p>Son ay hizmeti ekle alanındaki ek dönem bağlantısı gizlendi.</p></div><div><b>v2.1.45 · 24.12.2026</b><p>Ana sayfa başlık renkleri eşitlendi ve ince dalga çizgileri eklendi.</p></div><div><b>v2.1.44 · 24.12.2026</b><p>Emeklilik şartları ve talep tarihi tablolarının sütunları hizalandı.</p><b>v2.1.42 · 24.12.2026</b><p>Renk teması seçildiğinde menü otomatik kapanır.</p><b>v2.1.41 · 24.12.2026</b><p>Ana sayfa başlıkları veri aktarımı başlığına göre standartlaştırıldı.</p></div><div><b>v2.1.40 · 24.12.2026</b><p>Borçlanma giriş hücreleri bütünleşik tablo tasarımına uyarlandı.</p></div><div><b>v2.1.39 · 24.12.2026</b><p>Dijital Premium – ışıklı simge başlık tasarımı.</p></div><div><b>v2.1.38 · 24.12.2026</b><p>Hibrit Kurumsal Premium başlık tasarımı.</p></div><div><b>v2.1.37 · 24.12.2026</b><p>Talep tarihindeki durum tablosunun hücre gölgeleri Emeklilik Şartları ile eşitlendi.</p></div><div><b>v2.1.36 · 24.12.2026</b><p>Birleşik satır başlıkları seçili temaya uygun açık renkli yüzeye kavuştu.</p></div><div><b>v2.1.35 · 24.12.2026</b><p>Talep tarihindeki durum tablosunda yatay hücre boşlukları kaldırıldı.</p></div><div><b>v2.1.28 · 24.12.2026</b><p>Askerlik borçlanması ana sayfaya taslak olarak aktarılır; yalnız Hizmet dökümüne ekle ile hesaplara katılır.</p></div><div><b>v2.1.24 · 24.12.2026</b><p>Otomatik dönem örneği ekleme hatası düzeltildi.</p></div><div><b>v2.1.21 · 24.12.2026</b><p>Dinamik dönem örnekleri eklendi.</p></div><div><b>v2.1.19 · 24.12.2026</b><p>Yönetici veri alanındaki Yapıştır düğmesi kaldırıldı.</p></div><div><b>v2.1.18 · 24.12.2026</b><p>2027 brüt asgari ücret eklendi.</p></div><div><b>v2.1.17 · 24.12.2026</b><p>Yapıştır düğmesi şeffaf zemin ve koyu simge/yazı.</p></div><div><b>v2.1.16 · 23.12.2026</b><p>Yapıştır düğmesi görünürlüğü düzeltildi.</p></div><div><b>v2.1.15 · 23.12.2026</b><p>Metin yapıştırma alanı sadeleştirildi.</p></div><div><b>v2.1.14 · 23.12.2026</b><p>Veri aktarım düğmeleri sadeleştirildi.</p></div><div><b>v2.1.12 · 23.12.2026</b><p>Analiz merkezi ve kısayol düğmesi kaldırıldı.</p></div><div><b>v2.1.11 · 22.12.2026</b><p>Ek-25 varsayılan seçimleri ve kompakt giriş alanı.</p></div><div><b>v2.1.10 · 22.12.2026</b><p>Ek-25 bağımsız iletişim ve borçlanma tercihleri eklendi.</p></div><div><b>v2.1.9 · 14.12.2026</b><p>Döküm borçlanma PEK aktarımı ve yıllık kazanç tablosu uyumu düzeltildi.</p></div><div><b>v2.1.8 · 14.12.2026</b><p>Hesap denetimi genişletildi; doğrulanmamış aylık formülleri korunmuştur.</p></div><div><b>v2.1.7 · 14.12.2026</b><p>BYK ve 4/b asgari mukayese günleri güncellendi.</p></div><div><b>v2.1.5-Y · 06.12.2026</b><p>Hizmet dökümü tablo başlıkları ve üst boşluk daraltıldı.</p><b>v2.1.4-Y · 06.12.2026</b><p>2829 kontrolüne PDF önizleme ve yazdırma eklendi; diğer statüler başlangıçta kapalı.</p><b>v2.1.3-Y · 06.12.2026</b><p>Menü sayfalarının alt başlıkları ana sayfanın dinamik renk standardına bağlandı.</p><b>v2.1.2-Y · 06.12.2026</b><p>Menü sayfalarının ana başlıkları dinamik temaya bağlandı.</p><b>v2.1.1-Y · 06.12.2026</b><p>Logo ve Sade / Ayrıntılı seçimi dinamik renk temalarına bağlandı.</p><b>v2.1.0-Y · 06.12.2026</b><p>Yönetici sürümü: sürüm kartı ve güncelleme bilgileri eklendi.</p><p>Önceki düzenleme: dönem, gün ve kazanç örnek girişleri.</p></div></details></div>
     </div>
   </aside>
   <div class="ym-perde" id="ym-perde"></div>
@@ -4887,18 +4889,25 @@ function donemNorm(x) { var m = RX_DONEM.exec(String(x || "").trim()); if (!m) r
 // Standart mahiyetlerin yanı sıra denetim kaynaklı mahiyetler de aktarımda geçerlidir.
 var RX_BELGE_MAHIYETI = /^(?:(?:m[üu]f\.?\s*\/\s*denet\.?)\s+)?(?:as[ıiIİ]\u0307?l|ek|[iİIı]\u0307?ptal)$/i;
 function belgeMahiyetTani(x){return RX_BELGE_MAHIYETI.test(String(x||"").trim());}
+function fhzBelge(statu) { return /\bF(?:H|HS)Z\b/i.test(String(statu||"")); }
+function fhzDonem(x,statu) { return donemNorm(x) || (fhzBelge(statu)&&/^(?:19|20)\d{2}$/.test(String(x||"").trim())?String(x).trim():null); }
 function tokenSatir(line) {
   // Tek boşluklu satır: dönem çevresindeki alanları konumlarından bulup Excel'deki 19 sütunlu düzene yerleştirir
   var t = line.trim().split(/\s+/), di = -1;
-  for (var i = 0; i < t.length; i++) if (donemNorm(t[i])) { di = i; break; }
+  for (var i = 0; i < t.length; i++) if (fhzDonem(t[i],line)) { di = i; break; }
   if (di < 0) return null;
-  var on = t.slice(0, di), ar = t.slice(di + 1), c = ["", "", "", "", "", "", "", donemNorm(t[di])];
+  var on = t.slice(0, di), ar = t.slice(di + 1), c = ["", "", "", "", "", "", "", fhzDonem(t[di],line)];
   if (on.length && /^4\s*\/?\s*[abc]?$/i.test(on[0])) c[0] = on.shift();
   var si = -1; for (var k = 0; k < on.length; k++) if (/^\d{7,}$/.test(on[k])) { si = k; break; }
   if (si >= 0) { c[1] = on.slice(0, si).join(" "); c[2] = on[si]; var ad = []; for (var q = si + 1; q < on.length && !/^[\d\-]+$/.test(on[q]); q++) ad.push(on[q]); c[3] = ad.join(" "); var kal = on.slice(si + 1 + ad.length); c[4] = kal[0] || ""; c[5] = kal[1] || ""; c[6] = kal[2] || ""; }
   else c[1] = on.join(" ");
   // dönem sonrası: belge türü, mahiyet, gün, kazanç, giriş, uzun vade, çıkış ...
   var j = 0, ki = -1;
+  if (fhzBelge(c[1])) {
+    var ix = ar.findIndex(function(x){return /^0[.,]00(?:\/)?$/.test(x);});
+    if (ix>0 && /^\d{1,3}$/.test(ar[ix-1])) { c[8]=""; c[9]=""; c[10]=ar[ix-1]; c[11]=ar[ix]; return c.join("\t"); }
+    return null;
+  }
   for (var z = 0; z < ar.length; z++) if (/^\d{1,3}(\.\d{3})*,\d{1,2}$|^\d+,\d{1,2}$|^\d+\.\d{2}$/.test(ar[z])) { ki = z; break; }
   if (ki > 0 && /^\d{1,3}$/.test(ar[ki - 1])) {                      // kazanç bulundu: önündeki sayı gün, en baştaki 1-2 haneli sayı belge türü
     var on2 = ar.slice(0, ki - 1);
@@ -4935,12 +4944,12 @@ function cokSatirli(L) {
   });
   if (cur) kayitlar.push(cur);
   // Satır içinde dönem bulunan normal sekmeli kayıtlar varsa bu biçim değildir
-  if (!kayitlar.some(function (k) { return !k.toplam && k.c.some(function (x) { return donemNorm(x); }); })) return null;
+  if (!kayitlar.some(function (k) { return !k.toplam && k.c.some(function (x) { return fhzDonem(x,k.h[1]); }); })) return null;
   var out = [];
   kayitlar.forEach(function (k) {
     if (k.toplam) return;
     var h = k.h.filter(function (x, i) { return i < 4 || x; }); h[3] = String(h[3] || "").replace(/\s*\(.*\)\s*$/, ""); var kolu = h[0].replace(/^\(\*\)\s*/, ""), c = k.c;
-    var pi = -1; for (var i = 0; i < c.length; i++) if (donemNorm(c[i]) || (/fhsz/i.test(h[1] || "") && /^\d{4}$/.test(c[i]))) { pi = i; break; }
+    var pi = -1; for (var i = 0; i < c.length; i++) if (fhzDonem(c[i],h[1])) { pi = i; break; }
     if (pi < 0) return;
     var on = c.slice(0, pi), ar = c.slice(pi + 1), ki = -1;
     for (var j = 0; j < ar.length; j++) if (/^\d{1,3}(,\d{3})*\.\d{2}$|^\d{1,3}(\.\d{3})*,\d{2}$|^\d+[.,]\d{2}$/.test(ar[j].split("/")[0].trim())) { ki = j; break; }
@@ -4952,7 +4961,7 @@ function cokSatirli(L) {
     // tarih dışı hücreler: çıkıştan önceki eksik gün nedeni, sonraki işten çıkış nedeni
     var ci = -1; son.forEach(function (x, n) { if (tarih.test(x) && n > 0) ci = n; });
     son.forEach(function (x, n) { if (tarih.test(x) || x === "-") return; if (ci >= 0 && n > ci) cn = x; else eks = x; });
-    var donem = donemNorm(c[pi]) || c[pi];
+    var donem = fhzDonem(c[pi],h[1]);
     out.push([kolu, h[1] || "", h[2] || "", h[3] || "", on[0] || "-", on[1] || "-", on[2] || "-", donem, belge || "-", mah, gun, ar[ki], giris, eks, cikis, cn].join("\t"));
   });
   return out.length ? out.join("\n") : null;
@@ -4974,7 +4983,7 @@ function edgeDokumNorm(txt) {
     aday++; if(ilk<0) ilk=i;
     if(i+16>=L.length) return null;
     var c=L.slice(i+1,i+17).map(function(x){return x.trim();});
-    var kol=m[1].replace(/^\(\*\)\s*/,"").toLowerCase(), ozel=panoOzelBelge(kol,m[2]), d=donemNorm(c[5]);
+    var kol=m[1].replace(/^\(\*\)\s*/,"").toLowerCase(), ozel=panoOzelBelge(kol,m[2]), d=fhzDonem(c[5],m[2]);
     // Özel statülerde belge türü/kodu boş veya tire olabilir; boş hücreler konumdan okunur.
     if(!d || c[1]||c[3]||c[9]||c[15]||
        (!/^\d{1,3}$/.test(c[6]) && !(ozel && (!c[6]||c[6]==="-"))) ||
@@ -5180,7 +5189,22 @@ function parseDokumIc(txt, haric) {
     if (c.length < 5 || /^toplam/i.test(c[0])) return;
     var di = -1;
     for (var i = 0; i < c.length; i++) if (/^\d{4}\/\d{1,2}$/.test(c[i])) { di = i; break; }
-    if (di < 0 && /fhsz/i.test(c[1] || "")) { for (var f = 2; f < c.length; f++) if (/^\d{4}$/.test(c[f]) && sayi(c[f + 3]) != null) { r.fhsz = (r.fhsz || 0) + sayi(c[f + 3]); r.fhszYil = (r.fhszYil || []).concat([[c[f], sayi(c[f + 3])]]); break; } return; }
+    if (fhzBelge(c[1])) {
+      var fi=di>=0?di:c.findIndex(function(x,i){return i>=2&&/^(?:19|20)\d{2}$/.test(x);});
+      if(fi<0)return;
+      var off=fi-7, fh=off>=0?c.slice(off):new Array(-off).fill("").concat(c);
+      fh=fh.slice(0,19);while(fh.length<19)fh.push("");
+      var fg=sayi(fh[10]), fy=+c[fi].slice(0,4), fm=di>=0?+c[fi].split("/")[1]:0;
+      if(fg==null||!Number.isSafeInteger(fg)||fg<0)return;
+      var fes=/^4\s*\/?\s*c$/i.test(String(c[0]||"").replace(/^\(\*\)\s*/,""))&&/5434/.test(c[1]);
+      r.ham.push({h:fh,y:fy,k:c[fi],fhz:true});
+      if(String(fh[17]||"").trim()||haric&&haric[isimAnahtar(fh[3])])return;
+      if(/[iİı]̇?ptal/i.test(fh[9]||""))fg=-fg;
+      r.fhsz=(r.fhsz||0)+fg;
+      (r.fhszYil=r.fhszYil||[]).push([String(fy),fg]);
+      (r.fhzKayit=r.fhzKayit||[]).push({y:fy,m:fm,g:fg,es:fes});
+      return;
+    }
     if (di < 0) return;
     var kay = di - 7, hc = kay >= 0 ? c.slice(kay) : new Array(-kay).fill("").concat(c);
     hc = hc.slice(0, 19); while (hc.length < 19) hc.push("");
@@ -5222,6 +5246,11 @@ function parseDokumIc(txt, haric) {
       var cb = mk(y,n,1), ce = mk(y,n+1,1)-1;
       if (ydb || /bor[çc]/i.test(statu)) (r.malBorc4c = r.malBorc4c || {})[(r.seg4c || []).length] = true;
       (r.seg4c = r.seg4c || []).push([ce,gun,cb,giris,cikis]);
+      // Aylık hesabı için ayrı veri; mevcut 4/c hizmet ve statü kayıtlarına dokunulmaz.
+      // PEK / ek gösterge hücresinin yalnız kazanç (ilk) kısmını al.
+      var cPek = String(c[gi + 1] || "").split("/")[0].trim();
+      var cKaz = (iptal ? -1 : 1) * Math.abs(bfSayi(cPek));
+      (r.maas4c = r.maas4c || []).push({y:y,ay:n,gun:gun,kaz:cKaz,pekVar:/\d/.test(cPek)});
       if (gun > 0 && giris != null) r.girisler.push(giris);
       if (gun > 0 && cikis != null) r.cikislar.push(cikis);
       if (!r.sicil4c && hc[2]) r.sicil4c = hc[2];
@@ -5641,6 +5670,78 @@ function statuDagit128(kayit, T, eski) {
   });
   return {toplam:toplam,sec:sec,sorun:sorun,kayit:k};
 }
+/* Bağımsız alt sınır: sadece 2829 yaşlılık 4/a–4/b dosyaları.
+   Karma ayları kazanana yazmadan, son 2520'de değişmez ağırlığı ispatla.
+   Ham pozitif günler üst sınırdır; iptaller ve çakışmalar bu sınırı büyütemez.
+   Kesin 4/a alt sınırı için yalnız tamamen bağımsız modern ayları kullan. */
+function statuGuvenli4a149(o,d){
+  if(!d||S.yilTahmin||!Number.isFinite(o.T)||o.G<2520||o.gBorc||o.gFhsz||d.fhsz||
+     (S.borc||[]).length||(d.seg4c||[]).length||nv("g4c")||nv("g2925")||d.sonAy||
+     (v("sonst")&&v("sonst")!=="4a")||o.G!==o.g4a+o.gDiger)return null;
+  var aa=[],bb=[],aTop=0,bTop=0,ham=d.ham||[], xs=d.xSat||[];
+  function okGun(n){return Number.isSafeInteger(n)&&n>=0;}
+  function okT(n){return Number.isSafeInteger(n);}
+  function kapsa(r,g,c){
+    if(g!=null){if(!okT(g))return false;r.bas=Math.min(r.bas,g);r.son=Math.max(r.son,g);}
+    if(c!=null){if(!okT(c))return false;r.bas=Math.min(r.bas,c);r.son=Math.max(r.son,c);}
+    return true;
+  }
+  for(var i=0;i<(d.donemler||[]).length;i++){
+    var p=d.donemler[i],net=p.net,sat=p.sat||[];
+    if(!okGun(net)||!okT(p.bas)||!okT(p.son)||p.bas>p.son)return null;
+    aTop+=net;
+    var r={bas:p.bas,son:p.son,ust:0,alt:0},poz=0,eks=0,en=0,guven=true;
+    for(var j=0;j<sat.length;j++){
+      var x=sat[j],g=x.gun;
+      if(!Number.isSafeInteger(g)||!kapsa(r,x.giris,x.cikis))return null;
+      if(g>0&&!x.iptal){poz+=g;en=Math.max(en,g);}
+      else eks+=Math.abs(g);
+      if((x.giris!=null&&(x.giris<p.bas||x.giris>p.son))||
+         (x.cikis!=null&&(x.cikis<p.bas||x.cikis>p.son))||
+         (x.giris!=null&&x.cikis!=null&&x.giris>x.cikis))guven=false;
+    }
+    if(net>poz)return null;
+    r.ust=poz;
+    var q=ymd(p.bas);
+    if(guven&&p.bas>=mk(2011,3,1)&&p.bas===mk(q.y,q.m,1)&&p.son===mk(q.y,q.m+1,1)-1&&p.son<=o.T&&net<=30)
+      r.alt=Math.max(0,Math.min(net,en-eks));
+    if(r.ust)aa.push(r);
+  }
+  for(var j=0;j<(d.seg4b||[]).length;j++){
+    var s=d.seg4b[j];if(!okGun(s[1])||!okT(s[0]))return null;bTop+=s[1];
+  }
+  // Neti sıfıra düşen 4/b kaydı da olası çakışma olarak hesaba katılır.
+  var gorulen=Object.create(null);
+  for(var j=0;j<xs.length;j++){
+    var x=xs[j];if(!x.b||!x.gun)continue;
+    if(!okGun(x.gun)||!/^\d{4}\/\d{1,2}$/.test(x.k||"")||!ham[x.hi]||
+       /bor[çc]|SGDP|sosyal güvenlik destek/i.test(ham[x.hi].h[1]||"")||
+       !Number.isInteger(x.seg)||x.seg<0||x.seg>=(d.seg4b||[]).length||gorulen[x.seg])return null;
+    gorulen[x.seg]=true;
+    var s=d.seg4b[x.seg],q=x.k.split("/").map(Number);
+    if(q[1]<1||q[1]>12||s[1]>x.gun)return null;
+    var r={bas:mk(q[0],q[1],1),son:Math.max(s[0],mk(q[0],q[1]+1,1)-1),ust:x.gun,alt:0};
+    if(!kapsa(r,x.gir,x.cik))return null;
+    bb.push(r);
+  }
+  if((d.seg4b||[]).some(function(s,i){return s[1]>0&&!gorulen[i];})||
+     aTop!==o.g4a||bTop!==o.gDiger||bTop!==nv("g4b"))return null;
+  // 4/a alt sınırını başka statü veya başka 4/a dönem zarfıyla kesişen ayda kullanma.
+  aa.forEach(function(a){
+    if(bb.some(function(b){return a.bas<=b.son&&b.bas<=a.son;})||
+       aa.some(function(b){return a!==b&&a.bas<=b.son&&b.bas<=a.son;}))a.alt=0;
+  });
+  var tum=aa.concat(bb), aday=aa.filter(function(x){return x.alt>0;}).sort(function(a,b){return a.bas-b.bas;});
+  for(var i=0;i<aday.length;i++){
+    var bas=aday[i].bas;
+    // Sınır ayını ve talep tarihini kesen tüm günleri dahi üst sınıra ekle.
+    var ust=tum.reduce(function(n,x){return n+(x.son>=bas?x.ust:0);},0);
+    if(ust>2520)continue;
+    var alt=aday.reduce(function(n,x){return n+(x.bas>=bas?x.alt:0);},0);
+    if(alt>1260)return {gun:alt,bas:bas,ust:ust};
+  }
+  return null;
+}
 function statuKarar128(o){
   var d=S.dokum, eski=o.S0<D_0810, sonKural=malullukSecili()||o.olumTur;
   var k=[], sorun=[], bilgi=[], tarihSorunlari=[], belirsizBorc=[], karmaSinir=Object.create(null), statu31Fark={a:0,b:0}, statu31Ay=[], eksikBorc=0, baslik=sonKural?"Son fiilî sigortalılık":eski?"2829 m.8 · Son 2.520 gün":"5510 m.53 · Tüm hizmet";
@@ -5915,6 +6016,20 @@ function statuKarar128(o){
       sinirli.forEach(function(b){sorun.push(b.not);});
     }
   }
+  // Belirsizlik yalnız gün dağılımına aitse, bağımsız alt sınır ile
+  // 4/a ağırlığının değişmeyeceğini kanıtla. Genel veri/manuel teyit uyarıları korunur.
+  if(eski&&!sonKural&&kod==="4a"&&toplamGun===2520&&!manuel&&sorun.length&&
+     sorun.every(function(n){return n==="Statüye esas geçerli günler ile ana prim toplamı farklı; birlikte kontrol edilmeli."||
+       n==="2.520 gün sınırındaki farklı statülerin hizmet sırası teyit edilmeli."||
+       n==="Talep tarihini kesen dönemin fiilî günleri teyit edilmeli."||
+       /^Karma statülü \d{4}\/\d{1,2} döneminde 5510 m\.53 önceliği ve geçerli günler teyit edilmeli\.$/.test(n);})) {
+    var alt149=statuGuvenli4a149(o,d);
+    if(alt149){
+      bilgi=bilgi.concat(sorun);sorun=[];risk=0;
+      kaynak="Döküm · 4/a ağırlığı doğrulandı";
+      bilgi.push("Son 2.520 gün içinde en az "+nf(alt149.gun)+" gün 4/a, diğer statüler en çok "+nf(2520-alt149.gun)+" gün olabilir. Belirsiz günler sonucu değiştiremez. Gösterilen statü gün dağılımı hesaplanan dağılımdır; ilgili günler ayrıca teyit edilebilir.");
+    }
+  }
   // Tam olmayan dökümlerde kesin karar vermeyiz.
   // Kurumca doğrulanmış manuel veri, eksik/karma döküm için açık onayla kullanılabilir.
   if(v("statuTeyit")==="E"){
@@ -5998,7 +6113,11 @@ function hesapla() {
   if (S.dokum && S.dokum.ilkHesap && iso(v("ilk")) == null) o.uyari.push("<b>İlk işe giriş:</b> Dökümde giriş tarihi yok; " + S.dokum.ilkHesap.donem + ". dönem " + (S.dokum.ilkHesap.cikistan ? "çıkışı " : "sonu ") + fd(S.dokum.ilkHesap.son) + " − (" + S.dokum.ilkHesap.gun + " − 1) gün = " + fd(S.dokum.ilk) + " alındı.");
   if (S.dokum && S.dokum.devam && iso(v("ayr")) == null) { var dv = S.dokum.devam; o.uyari.push("<b>Çalışma devam ediyor:</b> " + esc(dv.isyeri) + " işyerinde " + (dv.giris != null ? fd(dv.giris) + " girişli çalışmanın" : "son bildirilen (" + dv.donem + ") çalışmanın") + " çıkışı yok."); }
   if (S.dokum && S.dokum.fiSatir) o.uyari.push("<b>Farklı isim:</b> " + esc(S.dokum.haricIsim.join(", ")) + " adına " + S.dokum.fiSatir + " kayıt (" + nf(S.dokum.fiGun) + " gün) hesaba katılmadı.");
-  if (o.gFhsz) o.uyari.push("<b>Fiili hizmet süresi zammı (5510/40):</b> " + nf(o.gFhsz) + " gün prim gününe eklendi.");
+  if (o.gFhsz) {
+    var fh=fhzDagilim(S.dokum);
+    o.uyari.push("<b>Fiilî hizmet süresi zammı (FHZ/FHSZ):</b> " + nf(o.gFhsz) + " gün prim gününe eklendi.");
+    if(fh.belirsiz) o.uyari.push("<b>FHZ dönem teyidi:</b> 2008 yılına ait "+nf(fh.belirsiz)+" gün toplamda mevcut; Ekim ayrımı doğrulanamadığından dönem dağılımına eklenmedi.");
+  }
   if (o.tur === "mck") {
     var mMal = iso(v("mckMal")), mOl = iso(v("mckOlum"));
     if (o.cins !== "K") o.uyari.push("<b>Malul çocuklu kadın:</b> Bu hak yalnızca kadın sigortalılar içindir.");
@@ -6602,6 +6721,7 @@ function dokumUygula(txt, sessiz) {
   var top = 0; Object.keys(r.yil).forEach(function (k) { top += r.yil[k]; });
   msg.className = "xl-msg hint ok";
   msg.textContent = (yeniKisi ? "Yeni kişi: önceki kişinin bilgileri temizlendi · " : "") + r.donemler.length + " dönem okundu · 4/a " + nf(top) + " gün" + (r.borc.length ? " · " + r.borc.length + " borçlanma" : "") + (r.fiSatir ? " · farklı isimli " + r.fiSatir + " kayıt (" + nf(r.fiGun) + " gün: " + r.haricIsim.join(", ") + ") hesaba katılmadı" : "") + (r.cakisma ? " · " + nf(r.cakisma) + " gün çakışma düşüldü" : "") +
+    (r.fhsz ? " · FHZ/FHSZ " + nf(r.fhsz) + " gün" : "") +
     (r.var4b && !r.diger["4b"] ? " · 4/b satırlarında gün 0 (hesaba katılmadı)" : r.var4b ? " · 4/b " + nf(r.diger["4b"]) + " gün" : "") +
     (r.ilkHesap ? " · İlk dönemde giriş tarihi yok: " + r.ilkHesap.donem + ". dönem " + (r.ilkHesap.cikistan ? "çıkışı " : "sonu ") + fd(r.ilkHesap.son) + " − (" + r.ilkHesap.gun + " − 1) gün = " + fd(r.ilk) + " ilk işe giriş alındı." : r.ilkUyari ? " · Dikkat: ilk dönem (" + fd(r.ilkUyari) + ") ile giriş tarihi uyuşmuyor, ilk işe girişi kontrol edin." : "");
   if (r.ilkUyari) msg.className = "xl-msg hint warn";
@@ -6690,7 +6810,7 @@ function panoHTMLMetni(h, plain) {
     if (!cells.length || tr.querySelector("table")) return;
     var a=cells.map(cellsText), first=a[0]||"";
     if (!/^(?:\(\*\)\s*)?4\s*\/?\s*[abc]$/i.test(first)) {other.push(a.join(" "));return;}
-    var d=donemNorm(a[7]), kol=first.replace(/\s|\//g,"").replace(/^\(\*\)/,"").toLowerCase();
+    var d=fhzDonem(a[7],a[1]), kol=first.replace(/\s|\//g,"").replace(/^\(\*\)/,"").toLowerCase();
     // Bilinmeyen satır veya birleştirilmiş hücre varsa tabloyu eksiksiz sayma.
     if (a.length<12 || a.length>19 || !d || cells.some(function(c){return c.colSpan!==1 || c.rowSpan!==1;}) ||
         !/^[\d]{1,3}$/.test(a[10]) || !/^[\d.,]+$/.test(a[11]) ||
@@ -6912,7 +7032,7 @@ function pdfMetin(buf) {
       var sutunu = function (x) { var a = null; sut.s.forEach(function (c) { if (x >= c.x - 1.5) a = c.ad; }); return a; };
       var govde = parca.filter(function (p) { return p.y < basY - 2; });
       var dX = sut.s.filter(function (c) { return c.ad === "donem"; })[0];
-      var capa = govde.filter(function (p) { return sutunu(p.x) === "donem" && /^\d{4}\/\d{1,2}$/.test(p.s); }).map(function (p) { return { y: p.y, h: {} }; });
+      var capa = govde.filter(function (p) { return sutunu(p.x) === "donem" && (/^\d{4}\/\d{1,2}$/.test(p.s) || (/^(?:19|20)\d{2}$/.test(p.s) && govde.some(function(z){return sutunu(z.x)==="statu" && Math.abs(z.y-p.y)<=6 && fhzBelge(z.s);}))); }).map(function (p) { return { y: p.y, h: {} }; });
       capa.sort(function (a, b) { return b.y - a.y; });
       govde.forEach(function (p) {
         var en = null, ed = 11;
@@ -6930,6 +7050,8 @@ function pdfMetin(buf) {
         var tarihR = /\b\d{1,2}\.\d{1,2}\.\d{4}\b/, tutarR = /-?\d[\d,]*\.\d{2}\b/;
         var mt = tarihR.exec(satir[iK]); if (mt) { satir[iK] = satir[iK].replace(mt[0], "").trim(); if (!satir[iC]) satir[iC] = mt[0]; }
         var mg = tarihR.test(satir[iG]) ? null : tutarR.exec(satir[iG]); if (mg) { if (!satir[iK]) satir[iK] = mg[0]; satir[iG] = satir[iG].replace(mg[0], "").trim(); }
+        // Yıl satırı ancak FHZ/FHSZ statüsüne aitse aktarılır.
+        if (/^\d{4}$/.test(satir[7]) && !fhzBelge(satir[1])) return;
         while (satir.length < 19) satir.push("");
         cikti.push(satir.join("\t"));
       });
@@ -7226,6 +7348,40 @@ function mkOlumYazi(o) {
     '<tr><td class="l yazi"><b>Hak sahipleri / hisse:</b> ' + hs + (H.liste.length ? " — toplam %" + tl(H.toplam) : "") +
     (m && o.olur ? " · <b>Güncel ödeme (" + fd(m.ref) + "): " + tl(m.genel) + " TL</b>" : "") + "</td></tr></table>";
 }
+// Mükteza: 4/c net hizmet aralıkları; borçlanma ve FHZ ayrı gösterilir.
+function muktezaEmSan(d) {
+  d=d||{};
+  var aylar={}, araliklar=[], toplam=0, fhz=0;
+  (d.seg4c||[]).forEach(function(s,i){
+    var gun=Number(s[1])||0, borc=!!(d.malBorc4c&&d.malBorc4c[i]), q=ymd(s[0]), ay=q.y*12+q.m-1;
+    if(!gun||!Number.isFinite(ay))return;
+    var k=ay+":"+Number(borc), a=aylar[k]||(aylar[k]={ay:ay,borc:borc,gun:0,giris:null,cikis:null,iptal:false});
+    a.gun+=gun;
+    if(gun<0)a.iptal=true;
+    else {
+      if(s[3]!=null)a.giris=a.giris==null?s[3]:Math.min(a.giris,s[3]);
+      if(s[4]!=null)a.cikis=a.cikis==null?s[4]:Math.max(a.cikis,s[4]);
+    }
+  });
+  Object.keys(aylar).map(function(k){return aylar[k];}).sort(function(a,b){return Number(a.borc)-Number(b.borc)||a.ay-b.ay;}).forEach(function(a){
+    if(!a.gun)return;
+    toplam+=a.gun;
+    // İptalle değişen tarih kesin değildir; yalnız bildirilen ay gösterilir.
+    if(a.iptal){a.giris=null;a.cikis=null;}
+    var s=araliklar[araliklar.length-1];
+    if(s&&s.borc===a.borc&&s.sonAy+1===a.ay&&s.cikis==null&&a.giris==null&&!s.iptal&&!a.iptal&&s.gun>0&&a.gun>0){
+      s.sonAy=a.ay;s.cikis=a.cikis;s.gun+=a.gun;
+    }else araliklar.push({ilkAy:a.ay,sonAy:a.ay,borc:a.borc,gun:a.gun,giris:a.giris,cikis:a.cikis,iptal:a.iptal});
+  });
+  (d.fhzKayit||[]).forEach(function(x){if(x.es)fhz+=Number(x.g)||0;});
+  araliklar.sort(function(a,b){return a.ilkAy-b.ilkAy||Number(a.borc)-Number(b.borc);});
+  if(fhz)araliklar.push({fhz:true,gun:fhz});
+  return {sicil:d.sicil4c||"",satirlar:araliklar,hizmet:toplam,fhz:fhz};
+}
+function muktezaEmSanTarih(t,ay){
+  if(t!=null)return fd(t);
+  return Number.isFinite(ay)?Math.floor(ay/12)+"/"+("0"+(ay%12+1)).slice(-2):"";
+}
 function mukteza(o) {
   var F = function (n) { return n == null ? "" : fd(n); };
   var cins = { E: "Erkek", K: "Kadın" }[o.cins] || "";
@@ -7259,16 +7415,25 @@ function mukteza(o) {
     else bk.push({ bas: x.bas, bit: x.bit, acik: x.acik, dSon: x.dSon });
   });
   var bkG = nv("g4b"), bkSure = bkG ? Math.floor(bkG / 360) + " yıl; " + Math.floor((bkG % 360) / 30) + " ay; " + (bkG % 30) + " gün" : "";
+  var emSan = muktezaEmSan(S.dokum);
   var brcG = [];   // aynı türden ardışık borçlanma satırları (dökümdeki aylık satırlar) tek satırda: başlangıç – bitiş, toplam gün
   S.borc.forEach(function (b) { var s = brcG[brcG.length - 1], bs = iso(b.bas), oB = s && iso(s.bit);
     if (s && s.tur === b.tur && bs != null && oB != null && bs === oB + 1) { s.bit = b.bit; s.gun = (+s.gun || 0) + (+b.gun || 0); }
     else brcG.push({ tur: b.tur, bas: b.bas, bit: b.bit, gun: +b.gun || 0 }); });
-  var brc = brcG.slice(0, 15), sol = '<table class="kalin bk-tab"><colgroup><col style="width:5.5%"><col style="width:9%"><col style="width:9%"><col style="width:5.5%"><col style="width:9%"><col style="width:9%"><col style="width:19%"><col style="width:13%"><col style="width:13%"><col style="width:8%"></colgroup>' +
-    '<tr><td colspan="3" class="bant bk-sic">BAĞKUR SİC :' + esc(v("sicil1479") || (S.dokum && S.dokum.sicil4b) || v("sicil2926")) + '</td><td colspan="3" class="bant">EM. SAN. SİC :</td><td colspan="4" class="bant">BORÇLANMALAR</td></tr>' +
-    '<tr class="t-head kucuk"><th class="l">Süre</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Süre</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Borçlanma Türü</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Gün</th></tr>';
+  var brc = brcG.slice(0, 15), sol = '<table class="kalin bk-tab"><colgroup><col style="width:6%"><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:7%"><col style="width:14%"><col style="width:11%"><col style="width:11%"><col style="width:7%"></colgroup>' +
+    '<tr><td colspan="3" class="bant bk-sic">BAĞKUR SİC :' + esc(v("sicil1479") || (S.dokum && S.dokum.sicil4b) || v("sicil2926")) + '</td><td colspan="3" class="bant es-sic">EM. SAN. SİC : ' + esc(emSan.sicil) + '</td><td colspan="4" class="bant">BORÇLANMALAR</td></tr>' +
+    '<tr class="t-head kucuk"><th class="l">Süre</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Gün</th><th class="l">Borçlanma Türü</th><th class="l">Başl. Tar.</th><th class="l">Bitiş Tar.</th><th class="l">Gün</th></tr>';
   var olY = o.olumTur && !o.eksik, nB = olY ? 9 : 15, n2925 = olY ? 8 : 9;
+  n2925=Math.max(n2925,emSan.satirlar.length+1);nB=Math.max(nB,n2925+1);
+  var emSanTop = (emSan.satirlar.length ? 'Toplam ' + nf(emSan.hizmet) + ' gün' + (emSan.fhz ? '<br>+ ' + nf(emSan.fhz) + ' FHZ = ' + nf(emSan.hizmet+emSan.fhz) : '') : '') +
+    (S.elle.g4c && nv("g4c")!==emSan.hizmet ? '<br>Manuel hizmet: ' + nf(nv("g4c")) + ' gün' : '');
   for (var i = 0; i < nB; i++) {
-    var b = brc[i], es = i === n2925 ? '<td colspan="3" class="bant">2925 SİC :</td>' : '<td class="l">Süre</td><td></td><td></td>';
+    var b = brc[i], e = emSan.satirlar[i];
+    var es = i === n2925 ? '<td colspan="3" class="bant">2925 SİC :</td>' :
+      i === n2925-1 ? '<td colspan="3" class="bant es-top">' + emSanTop + '</td>' : e ?
+      '<td class="c">' + esc(e.fhz ? '' : muktezaEmSanTarih(e.giris,e.ilkAy)) + '</td><td class="c">' +
+      esc(e.fhz ? '' : muktezaEmSanTarih(e.cikis,e.sonAy)) + '</td><td class="c">' +
+      nf(e.gun) + (e.borc ? '<br><small>Borç.</small>' : e.fhz ? '<br><small>FHZ</small>' : '') + '</td>' : '<td></td><td></td><td></td>';
     var bki = bk[i];
     sol += '<tr><td class="l">Süre</td><td class="c">' + (bki ? F(bki.bas) : "") + '</td><td class="c">' + (bki ? F(bki.bit) : "") + "</td>" + es +
       (b ? '<td class="l">' + esc(borcTur(b.tur)[1].replace(" borçlanması", "")) + '</td><td class="c">' + F(iso(b.bas)) + '</td><td class="c">' + F(iso(b.bit)) + '</td><td class="n">' + (b.gun || 0) + "</td>" : "<td></td><td></td><td></td><td></td>") + "</tr>";
@@ -7287,7 +7452,8 @@ function mukteza(o) {
     ["Borçlan.(1479 Askerlik)", "", "i"], ["Borçlan.(1479 Yurtdışı)", "", "i"], ["Borçlan.(1479 Doğum)", "", "i"], ["Borçlan.(2926 Askerlik)", "", "i"], ["Borçlan.(2926 Yurtdışı)", "", "i"], ["Borçlan.(2926 Doğum)", "", "i"],
     ["Borçlan. (Ask. /Av. /Dokt.)", z((bt.askerlik || 0) + (bt.avukat || 0) + (bt.doktora || 0)), "i"], ["Borçlan. (3201)", z(bt.yurtdisi), "i"], ["Borçlan. (Doğum)", z(bt.dogum), "i"],
     ["Borçlan. (Kısmi Çalışma)", z(bt.kismi), "i"], ["Borçlan. (Tut. ve Gözaltı)", z(bt.tutuk), "i"], ["Borçlan. (1402 S. Kanun)", "", "i"], ["Borçlan. (Fahri Asist.)", "", "i"],
-    [(bt.grev || bt.diger) ? "Borçlan. (Diğer)" : "", z((bt.grev || 0) + (bt.diger || 0)), "i"]];
+    ["Fiili Hizmet", z(emSan.fhz)]];
+  if (bt.grev || bt.diger) det.push(["Borçlan. (Diğer)", z((bt.grev || 0) + (bt.diger || 0)), "i"]);
   var sag = '<table class="kalin"><colgroup><col style="width:68%"><col></colgroup><tr><td colspan="2" class="bant">HİZMET DETAYI</td></tr>' +
     det.map(function (d) { return '<tr><td class="' + (d[2] || "l") + '">' + d[0] + '</td><td class="n ' + (d[2] === "altin" ? "altin" : "") + '">' + (d[1] === "" ? "" : d[1]) + "</td></tr>"; }).join("") +
     '<tr><td class="bant" style="text-align:left">GENEL TOPLAM</td><td class="bant n">' + o.G + "</td></tr></table>";
@@ -7400,7 +7566,8 @@ function bilgiFormu(o) {
   var sic4b = String(v("sicil1479") || (S.dokum && S.dokum.sicil4b) || "").trim(); if (sic4b && sic4b.length < 10) sic4b = "0" + sic4b;
   var c99=0,c02=0;
   if(S.dokum && !S.elle.g4c) (S.dokum.seg4c||[]).forEach(function(x){function cut(t){return x[0]<=t?x[1]:x[2]>t?0:Math.min(x[1],Math.max(0,ymd(t).d));} c99+=cut(t99);c02+=cut(t02);});
-  var sand = [[5, "Emek. San.", (S.dokum && S.dokum.sicil4c)||"", nv("g4c"), c99, c02], [22, "Bağ-Kur", sic4b, nv("g4b"), Math.min(b99, nv("g4b")), Math.min(b02, nv("g4b"))], [29, "Tar. Bağ-Kur", v("sicil2926"), 0, 0, 0], [31, "2925 Tarım Sig.", "", nv("g2925"), 0, 0]]
+  var esFhz=fhzDagilim(S.dokum).es, esOnce=esFhz[0]+esFhz[1];
+  var sand = [[5, "Emek. San.", (S.dokum && S.dokum.sicil4c)||"", nv("g4c")+esOnce, c99, c02], [22, "Bağ-Kur", sic4b, nv("g4b"), Math.min(b99, nv("g4b")), Math.min(b02, nv("g4b"))], [29, "Tar. Bağ-Kur", v("sicil2926"), 0, 0, 0], [31, "2925 Tarım Sig.", "", nv("g2925"), 0, 0]]
     .filter(function (x) { return x[3] > 0; });
   var tS = [0, 0, 0]; sand.forEach(function (x) { tS[0] += x[3]; tS[1] += x[4]; tS[2] += x[5]; });
   var sol2 = '<table><colgroup><col style="width:5%"><col style="width:7%"><col style="width:16%"><col style="width:18%"><col style="width:18%"><col style="width:18%"><col style="width:18%"></colgroup>' +
@@ -7416,12 +7583,12 @@ function bilgiFormu(o) {
     r3("İşten Ayrılma Tarihi", F(o.ayr)) + r3("Tahsis Talep Tarihi", F(o.talep)) + r3("506 SSK Prim Gün Sayısı", o.g4a) + r3("Borçlanılan Top.Gün Sayısı", o.gBorc) +
     r3("Geriye Götür.Borç.Gün  Say.(SSK)", (o.geri || 0) + '&nbsp;&nbsp;&nbsp;<span class="kirmizi">Geriye Götüren Gün Toplamı: ' + (o.geri || 0) + "</span>") +
     r3("Geri.Götür.Borç.Gün  Say.(Diğer San)", 0) + r3("3600 Gününü Doldurduğu Tarih", F(o.d3600)) + r3("Yer altı Daimi Gün (1/4)", 0) + r3("Münavebe+Daimi Hiz.Günü (1/4)", "") +
-    r3("İtibari Hizmet Günü (1/4)", 0) + r3("T.C. E.S.Fiili Hizmet Zammı", 0) + r3("Malül Çocuklu Kadın (1/4)", o.mck ? o.mck.ilave : "") + r3("Bakmakla Yükümlü Ol.Kişi (E/H)", v("bakmak") === "E" ? "E" : "H") +
-    r3("Fiili Hizmet Zammı (Güne İlave)", fhz) + r3("Fiili Hizmet Zammı (Yaştan İndirim)", fhz) + r3("Yd.Borç/Sözl.(B/S)", V("bfYdBS")) +
+    r3("İtibari Hizmet Günü (1/4)", 0) + r3("T.C. E.S.Fiili Hizmet Zammı", esOnce) + r3("Malül Çocuklu Kadın (1/4)", o.mck ? o.mck.ilave : "") + r3("Bakmakla Yükümlü Ol.Kişi (E/H)", v("bakmak") === "E" ? "E" : "H") +
+    r3("Fiili Hizmet Zammı (Güne İlave)", o.gFhsz ? (o.gFhsz-esOnce) : fhz) + r3("Fiili Hizmet Zammı (Yaştan İndirim)", fhz) + r3("Yd.Borç/Sözl.(B/S)", V("bfYdBS")) +
     '<tr><td rowspan="3" class="dik">Yurtdışı Çalışma</td><td>2000 Öncesi Gün Sayısı</td><td class="dg">0</td></tr><tr><td>2000-2008/09 Dön. Gün Say.</td><td class="dg">0</td></tr><tr><td>2008/10 Sonası Gün Sayısı</td><td class="dg">0</td></tr>' +
     '<tr><td rowspan="3" class="dik">Türkiye Çalışma</td><td>2000 Öncesi Gün Sayısı</td><td class="dg">' + dag[0] + '</td></tr><tr><td>2000-2008/09 Dön. Gün Say.</td><td class="dg">' + dag[1] + '</td></tr><tr><td>2008/10 Sonası Gün Sayısı</td><td class="dg">' + dag[2] + "</td></tr>" +
     r3("Yurtdışı çalışma gün sayısı", "") + r3("3395 Uygulama (E/H)", V("bf3395")) + r3("2000 Öncesi Gün Sayısı", dag[0]) + r3("2000-2008/09 Dön. Gün Sayısı", dag[1]) + r3("2008/10 Sonası Gün Sayısı", dag[2]) +
-    r3("Toplam Sandık Gün Sayısı", o.gDiger || 0) + r3("Toplam Prim Öd. Gün Sayısı", o.G) + r3("Malül Mü ? (E/H)", v("bfMalul") || (o.tur === "mal" ? "E" : "H")) + r3("Vergi İndirimi (E/H)", v("bfVergi") || (o.tur === "cg" ? "E" : "H")) +
+    r3("Toplam Sandık Gün Sayısı", (o.gDiger || 0)+esOnce) + r3("Toplam Prim Öd. Gün Sayısı", o.G) + r3("Malül Mü ? (E/H)", v("bfMalul") || (o.tur === "mal" ? "E" : "H")) + r3("Vergi İndirimi (E/H)", v("bfVergi") || (o.tur === "cg" ? "E" : "H")) +
     r3("Engellilik Oranı", v("bfEngel") || (o.tur === "cg" ? (o.cgVergi ? (v("cgOran") ? "%" + v("cgOran") : "") : v("cgDuzey")) : "")) + r3("Kontrol Muayene Tarihi", F(iso(v("bfKontrol")) != null ? iso(v("bfKontrol")) : iso(o.tur === "mal" ? v("malKmt") : o.tur === "cg" ? v("cgKmt") : ""))) + r3("Ölüm Tarihi", F(iso(v("olum")))) + r3("Erken Yaşlanma (E/H)", V("bfErken", "H")) +
     r3("Avukat / Noter (E/H)", V("bfAvukat", "H")) + r3("SGDP", V("bfSgdp", "H")) + r3("SGDP Başlama Tarihi", F(iso(v("bfSgdpBas")))) + "</table>";
   // --- Sağ 1: nüfus
@@ -7704,7 +7871,10 @@ function maasHesapla(p) {
     var gun = x[0], kaz = x[1] * c; gn += gun; gk += y2 <= 2004 ? kaz / 1e6 : kaz;
   }
   gk = (function () { var s04 = 0, s05 = 0; for (var y3 = 2000; y3 <= 2008; y3++) { var x3 = p.yil[y3] && p.yil[y3].b; if (!x3) continue; var c3 = 1; if (y3 < 2007) for (var k3 = y3 + 1; k3 <= 2007; k3++) c3 *= TUFE99[k3] * GH99[k3]; if (y3 <= 2004) s04 += x3[1] * c3; else s05 += x3[1] * c3; } return r2(s04 / 1e6) + s05; })();
-  var ogk2 = p.D8 ? r2(gk / p.D8) : 0, oyk2 = ogk2 * 360;
+  // 4/c hizmet birleşiminde FHZ kazançsız ilave gün; ABO ve kısmi aylık günlerine dahil,
+  // ortalama kazancın paydasına dahil değil. Diğer dosyalarda mevcut yöntem aynen geçerli.
+  var k8 = p.K8 == null ? p.D8 : p.K8, k9 = p.K9 == null ? p.D9 : p.K9;
+  var ogk2 = k8 ? r2(gk / k8) : 0, oyk2 = ogk2 * 360;
   var g1 = Math.min(D10, 3600), g2 = D10 >= 9000 ? 5400 : Math.max(0, D10 - 3600), g3 = D10 >= 9000 ? D10 - 9000 : 0;
   var abo2 = Math.trunc(g1 / 360) * 3.5 + Math.trunc(g2 / 360) * 2 + Math.trunc(g3 / 360) * 1.5;
   if (p.olum && D10 <= 8100) abo2 = 60;
@@ -7723,7 +7893,7 @@ function maasHesapla(p) {
     var m = 1; for (var k5 = y5 + 1; k5 < Y; k5++) m *= L(k5);
     bk += x5[1] * m; bn += x5[0];
   });
-  var aogk = p.D9 ? r2(bk / p.D9) : 0, oak = Math.round(aogk * 30 * 10) / 10;
+  var aogk = k9 ? r2(bk / k9) : 0, oak = Math.round(aogk * 30 * 10) / 10;
   var once2008 = p.ilk < mk(2008, 5, 1), b3 = 0, b3gun = 0, b2gun = D10, abo3;
   var duzeyB = p.duzey && p.D9 < 7200, at44 = 0, at46 = 0;
   if (once2008) { b3gun = duzeyB ? 0 : (p.D7 + p.D8) < 3600 ? 3600 - (p.D7 + p.D8) : 0; b2gun = Math.max(0, D10 - b3gun); at44 = r2(b3gun / 360) * 3; at46 = Math.min(90, r2(b2gun / 360) * 2); abo3 = at44 + at46; }
@@ -7740,7 +7910,7 @@ function maasHesapla(p) {
   if (!(yeniGiris && abo3 === D10 / 360 * 2)) abo3 = Math.round(abo3 * 100) / 100;   // Excel: 2008/10 sonrası girişte AT38/360×2 yuvarlanmadan kullanılır
   var staNormal = oak * abo3 / 100, altKaz = 0, altGun = 0;
   (p.altDonem || []).forEach(function(d){var m=1; for(var k=d.y+1;k<Y;k++) m*=L(k); altKaz+=d.gun*maasAltPEK(d.y,d.ay)*m; altGun+=d.gun;});
-  var altTam = p.D9 > 0 && altGun === p.D9 && !p.kamu;
+  var altTam = k9 > 0 && altGun === k9 && !p.kamu;
   var mukOAK = altTam ? r2(altKaz / altGun) * 30 : 0;
   var altOran = p.bakmak === "E" ? 40 : 35;
   var staAlt = altTam ? mukOAK * altOran / 100 : 0;
@@ -7864,6 +8034,25 @@ function gvUyariHtml(e, ne) {
 })();
 /* Prim günlerinin dönemlere dağılımı (2000 öncesi / 2000–2008/09 / 2008/10 sonrası): 4/a döküm günleri + Bağ-Kur (4/b) günleri + borçlanmalar.
    Excel "Bilgi Formu (Y)" H47:H49 ve H52:H54 ile aylık hesabı (maasVerisi) aynı dağılımı kullanır. */
+function fhzDagilim(d) {
+  var a=[0,0,0], es=[0,0,0], belirsiz=0, esBelirsiz=0, x08=[];
+  function ekle(x,i){a[i]+=x.g;if(x.es)es[i]+=x.g;}
+  (d&&d.fhzKayit||[]).forEach(function(x){
+    if(x.y<2000)ekle(x,0);else if(x.y<2008)ekle(x,1);else if(x.y>2008)ekle(x,2);
+    else if(x.m)ekle(x,x.m<=9?1:2);else x08.push(x);
+  });
+  var baz=[0,0];
+  (d&&d.seg4c||[]).forEach(function(x){var q=ymd(x[0]);if(q.y===2008)baz[q.m<=9?0:1]+=Math.max(0,x[1]);});
+  var c=x08.filter(function(x){return x.es&&x.g>0;}), sum=c.reduce(function(t,x){return t+x.g;},0);
+  // SGK dökümünde 2008 yılı iki ayrı FHZ satırı olabilir. Yalnızca bölünme
+  // normal 4/c hizmet dağılımıyla tekil olarak uyumluysa (yuvarlama farkı <=1) seç.
+  if(c.length&&baz[0]>0&&baz[1]>0&&c.length===2){
+    var oran=sum*baz[0]/(baz[0]+baz[1]), u=c.map(function(x){return Math.abs(x.g-oran)<=1;});
+    if(u[0]!==u[1]){ekle(c[u[0]?0:1],1);ekle(c[u[0]?1:0],2);x08=x08.filter(function(x){return c.indexOf(x)<0;});}
+  }
+  x08.forEach(function(x){if(x.es&&!!baz[0]!==!!baz[1])ekle(x,baz[0]?1:2);else {belirsiz+=x.g;if(x.es)esBelirsiz+=x.g;}});
+  return {gun:a,es:es,belirsiz:belirsiz,esBelirsiz:esBelirsiz};
+}
 function gunDagilim(o) {
   var Dg = (o && o.dag ? o.dag : [0, 0, 0]).slice(), s1 = mk(2000, 1, 1), s2 = mk(2008, 10, 1);
   if (S.dokum && S.dokum.donemler && S.dokum.donemler.length && S.yilDokum && JSON.stringify(S.yilDokum) === JSON.stringify(S.yil)) {
@@ -7880,6 +8069,7 @@ function gunDagilim(o) {
     var a1 = Math.round(gun * p1 / tum), a3 = Math.round(gun * p3 / tum);
     Dg[0] += a1; Dg[2] += a3; Dg[1] += gun - a1 - a3;
   });
+  var fh=fhzDagilim(S.dokum); fh.gun.forEach(function(g,i){Dg[i]+=g;});
   return Dg;
 }
 function maasBorcSatirlari() {
@@ -7888,6 +8078,7 @@ function maasBorcSatirlari() {
   return kaynak.reduce(function(out,b,i){var j=aktif.findIndex(function(a){return a.bas===b.bas && a.bit===b.bit && +a.gun===+b.gun && a.tur===b.tur;}); if(j>=0 && sat[i] && +sat[i].gun===+b.gun){aktif.splice(j,1);out.push(sat[i]);}return out;},[]);
 }
 function maasVerisi(o) {
+  if(o) o.maas4cUyari = "";
   if (o && o.malInceleme) return null;
   if (gvEksik(o).length) return null;
   if (!o || o.eksik || !S.dokum || !S.dokum.donemler.length) return null;
@@ -7916,12 +8107,37 @@ function maasVerisi(o) {
     var a1 = Math.round(gun * p1 / tum), a3 = Math.round(gun * p3 / tum);
     Dg[0] += a1; Dg[2] += a3; Dg[1] += gun - a1 - a3;
   });
+  var K8, K9, cHizmet = (S.dokum.seg4c || []).reduce(function(n,x){return n+(+x[1]||0);},0), cElle = nv("g4c");
+  // Yalnız Emekli Sandığı/4(c) hizmeti olan karma dosyalarda yeni aktarım.
+  if (cHizmet || cElle) {
+    var cH = S.dokum.maas4c || [], fh = fhzDagilim(S.dokum), cAy = {}, cTop = 0;
+    function cEksik(m){o.maas4cUyari=m;return null;}
+    if(cElle !== cHizmet || !cH.length) return cEksik("Emekli Sandığı günleri ve kazançlı hizmet dökümü uyuşmuyor; aylık için dökümü yeniden aktarın veya manuel günleri kontrol edin.");
+    if(fh.belirsiz) return cEksik("Fiilî hizmet zammının dönem ayrımı kesin değil; aylık hesabı için hizmet dönemleri teyit edilmeli.");
+    cH.forEach(function(d){
+      var k=d.y+"/"+d.ay, a=cAy[k]||(cAy[k]={y:d.y,ay:d.ay,gun:0,kaz:0,eksik:false});
+      a.gun+=d.gun;a.kaz+=d.kaz;cTop+=d.gun;
+      if(d.gun>0&&!d.pekVar)a.eksik=true;
+    });
+    var ca=Object.keys(cAy).map(function(k){return cAy[k];});
+    if(cTop!==cHizmet || ca.some(function(a){return a.gun<0 || a.gun>0&&(a.eksik||a.kaz<=0) || a.kaz<0;}))
+      return cEksik("Emekli Sandığı kazanç veya iptal bilgisi eksik; aylık hesabı için geçerli hizmet ve kazançlar kontrol edilmeli.");
+    ca.forEach(function(a){
+      var g=a.y<2000?"a":a.y<2008||a.y===2008&&a.ay<=9?"b":"c", i=g==="a"?0:g==="b"?1:2;
+      var t=yil[a.y]||(yil[a.y]={}), x=t[g]||(t[g]=[0,0]);x[0]+=a.gun;x[1]+=a.kaz;Dg[i]+=a.gun;
+      if(g==="c"&&a.gun>0)altDonem.push({y:a.y,ay:a.ay,gun:a.gun});
+    });
+    K8=Dg[1];K9=Dg[2];   // normal, kazanca esas günler
+    fh.gun.forEach(function(g,i){Dg[i]+=g;});
+    if(Number.isFinite(o.G)&&Dg.reduce(function(n,g){return n+g;},0)!==o.G)
+      return cEksik("Aylık hesabına aktarılabilen günler toplam hizmetle uyuşmuyor; dönem ve kazanç bilgileri kontrol edilmeli.");
+  }
   var t = ymd(o.T), bas2 = o.aylikBas || mk(t.y, t.m + 1, 1);
   var tm = o.tur === "mal", tc = o.tur === "cg", once = tm && v("malOnce") === "E", malul = tm && !once;
   var vergi = tc && !!o.cgVergi && !!v("cgOran"), duzey = tc && !o.cgVergi ? v("cgDuzey") : "";
   var olumT = o.tur === "olum" && o.olum != null;
   var turAd = olumT ? "Ölüm aylığı" : malul ? "Malullük aylığı" + (v("malMuhtac") === "E" ? " (başkasının bakımına muhtaç)" : "") : once ? "İşe girmeden önce malul" : vergi ? "Vergi indirimi (%" + v("cgOran") + ")" : duzey ? "Çalışma gücü – " + duzey : o.tur === "mck" ? "Malul çocuklu kadın (yaşlılık)" : "Yaşlılık";
-  return maasHesapla({ altDonem: altDonem, bakmak: v("bakmak") === "H" ? "H" : "E", yil: yil, D7: Dg[0], D8: Dg[1], D9: Dg[2], yas: Math.floor(o.yasN / 360), cins: o.cins, kamu: v("ko") === "K", ilk: o.ilk, T: o.T, aylikBas: bas2, olum: olumT, hisse: o.hisse, ref: (function () { var q = ymd(Math.max(o.talep || 0, o.T)); return mk(q.y, q.m + 1, 1); })(),
+  return maasHesapla({ K8:K8, K9:K9, altDonem: altDonem, bakmak: v("bakmak") === "H" ? "H" : "E", yil: yil, D7: Dg[0], D8: Dg[1], D9: Dg[2], yas: Math.floor(o.yasN / 360), cins: o.cins, kamu: v("ko") === "K", ilk: o.ilk, T: o.T, aylikBas: bas2, olum: olumT, hisse: o.hisse, ref: (function () { var q = ymd(Math.max(o.talep || 0, o.T)); return mk(q.y, q.m + 1, 1); })(),
     malul: malul, muhtac: malul && v("malMuhtac") === "E", once: once, vergi: vergi, duzey: duzey, engelli: vergi || !!duzey, turAd: turAd });
 }
 function tl(n, d) { return (n || 0).toLocaleString("tr-TR", { minimumFractionDigits: d == null ? 2 : d, maximumFractionDigits: d == null ? 2 : d }); }
@@ -7942,7 +8158,7 @@ function maasTablo(o) {
   /*@/YON*/
   if (o && o.malInceleme) return '<div class="mh"><h4>MALULLÜK AYLIĞI</h4><p>' + esc(malSonAciklama(o.malSon)) + '</p></div>';
   if (gE.length) return '<div class="mh"><h4>EMEKLİ AYLIĞI HESABI</h4>' + gvUyariHtml(gE, "Emekli aylığı") + "</div>";
-  if (!m) return '<div class="mh"><h4>EMEKLİ AYLIĞI HESABI</h4><p>Aylık hesabı için hizmet dökümünü (kazançlarıyla) yapıştırın ve zorunlu alanları doldurun.</p></div>';
+  if (!m) return '<div class="mh"><h4>EMEKLİ AYLIĞI HESABI</h4><p>' + (o && o.maas4cUyari ? esc(o.maas4cUyari) : "Aylık hesabı için hizmet dökümünü (kazançlarıyla) yapıştırın ve zorunlu alanları doldurun.") + '</p></div>';
   var s = function (a, b, k) { return "<tr" + (k ? ' class="k"' : "") + "><td>" + a + '</td><td class="n">' + b + "</td></tr>"; };
   var h = '<div class="mh"><h4>EMEKLİ AYLIĞI HESABI</h4>' +
     "<table>" + s("Adı Soyadı / T.C. Kimlik No", esc(v("ad")) + " / " + esc(v("tc"))) + s("Tahsis talep tarihi / Aylık başlangıç tarihi", fd(o.T) + " / " + fd(o.aylikBas || mk(ymd(o.T).y, ymd(o.T).m + 1, 1))) +
@@ -8632,7 +8848,7 @@ function toptanYasGoster(R, talep) {
 function renderYan(o) {
   if (!document.getElementById("x-top")) return;
   var gE = gvEksik(o), m = gE.length ? null : o && o.maas, gU = document.getElementById("x-gv-uyari");
-  if (gU) { gU.innerHTML = gE.length && o && !o.eksik ? gvUyariHtml(gE, "Aylık") : ""; gU.hidden = !gU.innerHTML; if (gU.hidden) gU.classList.remove("acik"); }
+  if (gU) { gU.innerHTML = gE.length && o && !o.eksik ? gvUyariHtml(gE, "Aylık") : o && o.maas4cUyari ? '<div class="gv-uyari" role="alert">' + esc(o.maas4cUyari) + '</div>' : ""; gU.hidden = !gU.innerHTML; if (gU.hidden) gU.classList.remove("acik"); }
   var tE = gE;
   var tU = document.getElementById("x-to-gv-uyari");
   if (tU) { tU.innerHTML = tE.length && o && !o.eksik ? gvUyariHtml(tE, "Toptan ödeme") : ""; tU.hidden = !tU.innerHTML; if (tU.hidden) tU.classList.remove("acik"); }
